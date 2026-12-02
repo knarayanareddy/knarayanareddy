@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-01",
-  "generated_at": "2026-12-01T22:45:00Z",
-  "window_days": 367,
-  "total_contributions": 5507,
-  "commits": 4676,
-  "pull_requests": 733,
-  "issues": 0,
-  "repos_contributed": 155,
-  "current_streak": 71,
-  "longest_streak": 71,
+  "generated": "2026-12-02",
+  "generated_at": "2026-12-02T02:26:00Z",
+  "window_days": 368,
+  "total_contributions": 5518,
+  "commits": 4681,
+  "pull_requests": 736,
+  "issues": 3,
+  "repos_contributed": 156,
+  "current_streak": 72,
+  "longest_streak": 72,
   "best_day": {
     "date": "2026-03-08",
     "count": 279
   },
   "weekday": [
     920,
-    678,
-    843,
+    681,
+    852,
     693,
     730,
-    776,
+    775,
     867
   ],
   "hours": [
@@ -34,8 +34,8 @@
     22,
     16,
     21,
-    28,
-    46,
+    18,
+    37,
     72,
     74,
     52,
@@ -44,12 +44,12 @@
     27,
     25,
     17,
-    53,
-    52,
-    10
+    48,
+    50,
+    15
   ],
   "hour_sample": {
-    "commits": 645,
+    "commits": 624,
     "days": 120,
     "repos": 14
   },
@@ -91,7 +91,7 @@
     47,
     120,
     0,
-    9,
+    8,
     10,
     13,
     20,
@@ -106,7 +106,7 @@
     240,
     175,
     224,
-    59
+    71
   ],
   "calendar": [
     {
@@ -1171,7 +1171,7 @@
     },
     {
       "date": "2026-08-22",
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-08-23",
@@ -1575,7 +1575,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 3
+      "count": 6
+    },
+    {
+      "date": "2026-12-02",
+      "count": 9
     }
   ],
   "languages": [
