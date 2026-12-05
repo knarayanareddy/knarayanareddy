@@ -12,8 +12,8 @@
       "repo": "toolscour",
       "metric": "12,771 tools",
       "phase": 1.7,
-      "captured": "2026-12-04T05:23:19Z",
-      "age_days": 1,
+      "captured": "2026-12-05T13:30:48Z",
+      "age_days": 0,
       "confirmed_live": true
     },
     {
@@ -21,7 +21,7 @@
       "metric": "50,000+ repos",
       "phase": 3.1,
       "captured": "2026-11-19T13:34:40Z",
-      "age_days": 15,
+      "age_days": 16,
       "confirmed_live": true
     },
     {
