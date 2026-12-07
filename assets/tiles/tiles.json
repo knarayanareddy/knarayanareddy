@@ -5,15 +5,15 @@
       "metric": "manuscript pipeline",
       "phase": 0.0,
       "captured": "2026-12-01T22:53:13Z",
-      "age_days": 5,
+      "age_days": 6,
       "confirmed_live": true
     },
     {
       "repo": "toolscour",
       "metric": "12,771 tools",
       "phase": 1.7,
-      "captured": "2026-12-06T13:44:14Z",
-      "age_days": 1,
+      "captured": "2026-12-07T15:50:00Z",
+      "age_days": 0,
       "confirmed_live": true
     },
     {
@@ -37,7 +37,7 @@
       "metric": "38 templates",
       "phase": 2.4,
       "captured": "2026-11-23T19:23:26Z",
-      "age_days": 13,
+      "age_days": 14,
       "confirmed_live": true
     },
     {
