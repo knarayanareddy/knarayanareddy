@@ -1,8 +1,8 @@
 {
   "followers": 5,
-  "public_repos": 171,
+  "public_repos": 172,
   "generated": "2026-11-02 10:13 UTC",
-  "repos": 165,
+  "repos": 166,
   "stars": 119,
   "forks": 10,
   "site_count": 40,
@@ -37,11 +37,24 @@
       1
     ],
     [
+      "C",
+      1
+    ],
+    [
       "Kotlin",
       1
     ]
   ],
   "sites": [
+    {
+      "repo": "toolscour",
+      "url": "https://knarayanareddy.github.io/toolscour/",
+      "pages": true,
+      "lang": "JavaScript",
+      "stars": 1,
+      "pushed": "2026-12-08",
+      "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
+    },
     {
       "repo": "FreeWebsitedesignandPrompts",
       "url": "https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/",
@@ -50,15 +63,6 @@
       "stars": 8,
       "pushed": "2026-12-07",
       "blurb": "all the cool looking websites are behind paywalls for people to access, i am trying to democratize this and create a collection of awesome website templates with detailed prompts on how they are built so they can be redily adapted to your use case and can be customized."
-    },
-    {
-      "repo": "toolscour",
-      "url": "https://knarayanareddy.github.io/toolscour/",
-      "pages": true,
-      "lang": "JavaScript",
-      "stars": 1,
-      "pushed": "2026-12-07",
-      "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
     },
     {
       "repo": "Aeroscribe",
