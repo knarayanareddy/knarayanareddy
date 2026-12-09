@@ -3,14 +3,14 @@
   "public_repos": 172,
   "generated": "2026-11-02 10:13 UTC",
   "repos": 166,
-  "stars": 119,
+  "stars": 120,
   "forks": 10,
   "site_count": 40,
   "pages_count": 38,
   "languages": [
     [
       "TypeScript",
-      64
+      65
     ],
     [
       "Python",
@@ -33,10 +33,6 @@
       2
     ],
     [
-      "Gherkin",
-      1
-    ],
-    [
       "C",
       1
     ],
@@ -52,7 +48,7 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-08",
+      "pushed": "2026-12-09",
       "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
     },
     {
@@ -60,7 +56,7 @@
       "url": "https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/",
       "pages": true,
       "lang": "HTML",
-      "stars": 8,
+      "stars": 9,
       "pushed": "2026-12-07",
       "blurb": "all the cool looking websites are behind paywalls for people to access, i am trying to democratize this and create a collection of awesome website templates with detailed prompts on how they are built so they can be redily adapted to your use case and can be customized."
     },
