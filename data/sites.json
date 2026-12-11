@@ -1,8 +1,8 @@
 {
   "followers": 5,
-  "public_repos": 173,
+  "public_repos": 172,
   "generated": "2026-11-02 10:13 UTC",
-  "repos": 167,
+  "repos": 166,
   "stars": 120,
   "forks": 10,
   "site_count": 40,
@@ -10,7 +10,7 @@
   "languages": [
     [
       "TypeScript",
-      66
+      65
     ],
     [
       "Python",
@@ -48,7 +48,7 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-11",
       "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
     },
     {

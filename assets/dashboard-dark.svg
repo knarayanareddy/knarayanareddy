@@ -38,7 +38,7 @@
 
   <!-- header -->
   <text class="mono" x="44" y="38" font-size="11.5" letter-spacing="3.2" fill="#58a6ff">SIGNAL DASHBOARD</text>
-  <text class="mono" x="856" y="38" font-size="10" letter-spacing="0.6" fill="#8b949e" text-anchor="end">last 370 days · generated 2026-12-11 15:04 UTC</text>
+  <text class="mono" x="856" y="38" font-size="10" letter-spacing="0.6" fill="#8b949e" text-anchor="end">last 370 days · generated 2026-12-11 20:59 UTC</text>
   <line x1="44" y1="50" x2="856" y2="50" stroke="#30363d" stroke-width="1" opacity="0.7"/>
 
   <!-- zone A: rhythm -->
@@ -135,12 +135,12 @@
 
   <!-- languages -->
   <text class="mono" x="44" y="344" font-size="10" letter-spacing="1.4" fill="#8b949e">LANGUAGE MIX</text>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.10s" x="44.0" y="356" width="382.6" height="9" rx="3" fill="#58a6ff" opacity="0.90"/><title>TypeScript — 66 repos (47%)</title></g>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.16s" x="429.6" y="356" width="230.7" height="9" rx="3" fill="#a371f7" opacity="0.81"/><title>Python — 40 repos (29%)</title></g>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.22s" x="663.2" y="356" width="84.6" height="9" rx="3" fill="#3fb950" opacity="0.72"/><title>JavaScript — 15 repos (11%)</title></g>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.28s" x="750.8" y="356" width="55.4" height="9" rx="3" fill="#f0883e" opacity="0.63"/><title>HTML — 10 repos (7%)</title></g>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.34s" x="809.3" y="356" width="20.4" height="9" rx="3" fill="#8b949e" opacity="0.54"/><title>Rust — 4 repos (3%)</title></g>
-    <g class="hcol"><rect class="bar" style="animation-delay:1.40s" x="832.6" y="356" width="8.7" height="9" rx="3" fill="#30363d" opacity="0.45"/><title>Go — 2 repos (1%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.10s" x="44.0" y="356" width="379.5" height="9" rx="3" fill="#58a6ff" opacity="0.90"/><title>TypeScript — 65 repos (47%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.16s" x="426.5" y="356" width="232.4" height="9" rx="3" fill="#a371f7" opacity="0.81"/><title>Python — 40 repos (29%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.22s" x="661.8" y="356" width="85.3" height="9" rx="3" fill="#3fb950" opacity="0.72"/><title>JavaScript — 15 repos (11%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.28s" x="750.1" y="356" width="55.8" height="9" rx="3" fill="#f0883e" opacity="0.63"/><title>HTML — 10 repos (7%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.34s" x="808.9" y="356" width="20.5" height="9" rx="3" fill="#8b949e" opacity="0.54"/><title>Rust — 4 repos (3%)</title></g>
+    <g class="hcol"><rect class="bar" style="animation-delay:1.40s" x="832.5" y="356" width="8.8" height="9" rx="3" fill="#30363d" opacity="0.45"/><title>Go — 2 repos (1%)</title></g>
     <text class="mono" x="44" y="386" font-size="9.5" fill="#8b949e"><tspan fill="#58a6ff">■</tspan> TypeScript 47%   <tspan fill="#a371f7">■</tspan> Python 29%   <tspan fill="#3fb950">■</tspan> JavaScript 11%   <tspan fill="#f0883e">■</tspan> HTML 7%   <tspan fill="#8b949e">■</tspan> Rust 3%   <tspan fill="#30363d">■</tspan> Go 1%</text>
 
   <text class="mono" x="44" y="410" font-size="8.5" letter-spacing="0.3" fill="#8b949e">best day 2026-03-08 · 279 contributions</text>
