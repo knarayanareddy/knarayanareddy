@@ -2,16 +2,16 @@
   "3dexperimentation": {
     "cover_bytes": 23315,
     "frames": 34,
-    "gif_bytes": 2337269,
+    "gif_bytes": 2337261,
     "label": "canvas film studio",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
     "url": "https://knarayanareddy.github.io/3dexperimentation/"
   },
   "AI-Arsenal": {
-    "cover_bytes": 26387,
+    "cover_bytes": 26638,
     "frames": 24,
-    "gif_bytes": 1901528,
+    "gif_bytes": 1931211,
     "label": "schema-first encyclopedia",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
@@ -27,9 +27,9 @@
     "url": "https://knarayanareddy.github.io/AI-Daily/"
   },
   "Aeroscribe": {
-    "cover_bytes": 27996,
+    "cover_bytes": 27780,
     "frames": 24,
-    "gif_bytes": 3927250,
+    "gif_bytes": 3928464,
     "label": "manuscript pipeline",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
@@ -47,16 +47,16 @@
   "Magpie": {
     "cover_bytes": 28719,
     "frames": 24,
-    "gif_bytes": 2768291,
+    "gif_bytes": 2768790,
     "label": "autonomous classifieds scout",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
     "url": "https://knarayanareddy.github.io/Magpie/"
   },
   "Nimbus": {
-    "cover_bytes": 18222,
+    "cover_bytes": 18087,
     "frames": 24,
-    "gif_bytes": 2469299,
+    "gif_bytes": 2468994,
     "label": "parametric climate cover",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
@@ -81,9 +81,9 @@
     "url": "https://knarayanareddy.github.io/curiolab/"
   },
   "dreamswarm": {
-    "cover_bytes": 18246,
+    "cover_bytes": 18250,
     "frames": 24,
-    "gif_bytes": 2248713,
+    "gif_bytes": 2245572,
     "label": "multi-agent orchestrator",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
@@ -126,9 +126,9 @@
     "url": "https://knarayanareddy.github.io/jointcheck-solder-inspection/"
   },
   "proofpress-evidence-portal": {
-    "cover_bytes": 32320,
+    "cover_bytes": 32855,
     "frames": 34,
-    "gif_bytes": 4110743,
+    "gif_bytes": 4364316,
     "label": "Three.js evidence journey",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
@@ -162,18 +162,18 @@
     "url": "https://knarayanareddy.github.io/sallie-returns-ai-agent/"
   },
   "toolscour": {
-    "cover_bytes": 22693,
+    "cover_bytes": 22816,
     "frames": 24,
-    "gif_bytes": 2138643,
+    "gif_bytes": 2152743,
     "label": "3D knowledge galaxy",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
     "url": "https://knarayanareddy.github.io/toolscour/"
   },
   "twitch-codex": {
-    "cover_bytes": 26493,
+    "cover_bytes": 26507,
     "frames": 24,
-    "gif_bytes": 2422252,
+    "gif_bytes": 2427752,
     "label": "live-audience builds",
     "recorded": "2026-12-16",
     "under_camo_limit": true,
