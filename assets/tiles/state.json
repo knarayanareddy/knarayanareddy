@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-16T15:27:37Z",
+  "checked": "2026-12-17T11:01:28Z",
   "fresh_days": 21,
   "sites": {
     "3dexperimentation": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:16Z",
       "confirmed_live": false
     },
     "AI-Arsenal": {
       "age_days": 0,
-      "captured": "2026-12-16T00:33:13Z",
+      "captured": "2026-12-16T15:30:19Z",
       "confirmed_live": true
     },
     "AI-Daily": {
@@ -18,12 +18,12 @@
       "confirmed_live": true
     },
     "Aerorepos": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:18Z",
       "confirmed_live": false
     },
     "Aeroscribe": {
-      "age_days": 14,
+      "age_days": 15,
       "captured": "2026-12-01T22:53:13Z",
       "confirmed_live": true
     },
@@ -48,18 +48,18 @@
       "confirmed_live": false
     },
     "F1Elastichopsworkshack": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:14Z",
       "confirmed_live": false
     },
     "FreeWebsitedesignandPrompts": {
-      "age_days": 2,
+      "age_days": 3,
       "captured": "2026-12-13T19:17:35Z",
       "confirmed_live": true
     },
     "Handy": {
       "age_days": 0,
-      "captured": "2026-12-16T00:33:12Z",
+      "captured": "2026-12-16T15:30:19Z",
       "confirmed_live": true
     },
     "LEGACYVAULTV1.0": {
@@ -68,7 +68,7 @@
       "confirmed_live": false
     },
     "Magpie": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:37Z",
       "confirmed_live": false
     },
@@ -83,7 +83,7 @@
       "confirmed_live": false
     },
     "WebsitedesignandPrompts": {
-      "age_days": 22,
+      "age_days": 23,
       "captured": "2026-11-23T19:23:26Z",
       "confirmed_live": false
     },
@@ -133,7 +133,7 @@
       "confirmed_live": false
     },
     "idea-dump": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:38Z",
       "confirmed_live": false
     },
@@ -153,7 +153,7 @@
       "confirmed_live": false
     },
     "nexttime": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:22Z",
       "confirmed_live": false
     },
@@ -194,7 +194,7 @@
     },
     "toolscour": {
       "age_days": 0,
-      "captured": "2026-12-16T00:33:12Z",
+      "captured": "2026-12-16T15:30:19Z",
       "confirmed_live": true
     },
     "twitch-codex": {
@@ -203,7 +203,7 @@
       "confirmed_live": false
     },
     "vouwfiets": {
-      "age_days": 44,
+      "age_days": 45,
       "captured": "2026-11-02T08:21:32Z",
       "confirmed_live": false
     }

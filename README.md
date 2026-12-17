@@ -97,7 +97,7 @@ class KiranNarayanareddy:
 <div align="center">
 
 <!-- COUNTERS:START -->
-**38 live GitHub Pages sites** · **40 live deployments** · **167 original repositories** · **120 stars** · **10 forks** · **5 followers**
+**38 live GitHub Pages sites** · **40 live deployments** · **167 original repositories** · **120 stars** · **11 forks** · **5 followers**
 
 <sub>**TypeScript** 66 · **Python** 40 · **JavaScript** 15 · **HTML** 10 · **Rust** 4 · **Go** 2</sub>
 <!-- COUNTERS:END -->
@@ -192,7 +192,7 @@ class KiranNarayanareddy:
 </table>
 </details>
 
-<sub><b>Why the grid opens a player instead of playing here:</b> GitHub strips JavaScript from a README and strips <code>loading=lazy</code> from README images, so every image downloads and nothing can be started by a click. Playing all 19 inline would cost every visitor ~41 MB; this section costs ~406 kB of covers plus the two inline recordings. <a href="https://knarayanareddy.github.io/knarayanareddy/reel.html">Open the player</a> to browse all of them with hover previews. Each is captioned with its own date — none is a live feed.</sub>
+<sub><b>Why the grid opens a player instead of playing here:</b> GitHub strips JavaScript from a README and strips <code>loading=lazy</code> from README images, so every image downloads and nothing can be started by a click. Playing all 19 inline would cost every visitor ~42 MB; this section costs ~406 kB of covers plus the two inline recordings. <a href="https://knarayanareddy.github.io/knarayanareddy/reel.html">Open the player</a> to browse all of them with hover previews. Each is captioned with its own date — none is a live feed.</sub>
 <!-- REELS:END -->
 
 ### 📸 Every deployment, as it actually looks
@@ -292,8 +292,8 @@ class KiranNarayanareddy:
 </div>
 
 <!-- SHIPPED:START -->
-- 🚀 **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-16
-- 🛰️ **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-16
+- 🚀 **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-17
+- 🛰️ **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-17
 - 🧠 **[`FreeWebsitedesignandPrompts`](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts)** — [live](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/) · pushed 2026-12-13
 - 🧪 **[`Aeroscribe`](https://github.com/knarayanareddy/Aeroscribe)** — [live](https://knarayanareddy.github.io/Aeroscribe/) · pushed 2026-12-01
 - 🔭 **[`AI-Daily`](https://github.com/knarayanareddy/AI-Daily)** — [live](https://knarayanareddy.github.io/AI-Daily/) · pushed 2026-11-28
