@@ -3,8 +3,8 @@
   "public_repos": 173,
   "generated": "2026-11-02 10:13 UTC",
   "repos": 167,
-  "stars": 120,
-  "forks": 11,
+  "stars": 121,
+  "forks": 10,
   "site_count": 40,
   "pages_count": 38,
   "languages": [
@@ -48,7 +48,7 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "blurb": "Schema-first, Markdown-native encyclopedia of AI engineering — readable by humans, LLMs and agents"
     },
     {
@@ -57,7 +57,7 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-19",
       "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/",
       "pages": true,
       "lang": "HTML",
-      "stars": 9,
+      "stars": 10,
       "pushed": "2026-12-13",
       "blurb": "all the cool looking websites are behind paywalls for people to access, i am trying to democratize this and create a collection of awesome website templates with detailed prompts on how they are built so they can be redily adapted to your use case and can be customized."
     },
