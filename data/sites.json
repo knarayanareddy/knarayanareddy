@@ -43,21 +43,12 @@
   ],
   "sites": [
     {
-      "repo": "gitscour",
-      "url": "https://knarayanareddy.github.io/gitscour/",
-      "pages": true,
-      "lang": "Python",
-      "stars": 1,
-      "pushed": "2026-12-23",
-      "blurb": "Queryable knowledge base of 50,000+ high-star GitHub repositories, sharded and served free from Pages"
-    },
-    {
       "repo": "AI-Arsenal",
       "url": "https://knarayanareddy.github.io/AI-Arsenal/",
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "blurb": "Schema-first, Markdown-native encyclopedia of AI engineering — readable by humans, LLMs and agents"
     },
     {
@@ -66,8 +57,17 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-23",
+      "pushed": "2026-12-24",
       "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
+    },
+    {
+      "repo": "gitscour",
+      "url": "https://knarayanareddy.github.io/gitscour/",
+      "pages": true,
+      "lang": "Python",
+      "stars": 1,
+      "pushed": "2026-12-23",
+      "blurb": "Queryable knowledge base of 50,000+ high-star GitHub repositories, sharded and served free from Pages"
     },
     {
       "repo": "FreeWebsitedesignandPrompts",
