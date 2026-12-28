@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T13:17:19Z",
+  "checked": "2026-12-28T22:38:06Z",
   "fresh_days": 21,
   "sites": {
     "3dexperimentation": {
@@ -8,12 +8,12 @@
       "confirmed_live": false
     },
     "AI-Arsenal": {
-      "age_days": 1,
-      "captured": "2026-12-27T11:17:26Z",
+      "age_days": 0,
+      "captured": "2026-12-28T13:27:20Z",
       "confirmed_live": true
     },
     "AI-Daily": {
-      "age_days": 28,
+      "age_days": 29,
       "captured": "2026-11-29T13:35:36Z",
       "confirmed_live": false
     },
@@ -53,13 +53,13 @@
       "confirmed_live": false
     },
     "FreeWebsitedesignandPrompts": {
-      "age_days": 14,
+      "age_days": 15,
       "captured": "2026-12-13T19:17:35Z",
       "confirmed_live": true
     },
     "Handy": {
-      "age_days": 1,
-      "captured": "2026-12-27T11:17:25Z",
+      "age_days": 0,
+      "captured": "2026-12-28T13:27:19Z",
       "confirmed_live": true
     },
     "LEGACYVAULTV1.0": {
@@ -83,7 +83,7 @@
       "confirmed_live": false
     },
     "WebsitedesignandPrompts": {
-      "age_days": 34,
+      "age_days": 35,
       "captured": "2026-11-23T19:23:26Z",
       "confirmed_live": false
     },
@@ -193,8 +193,8 @@
       "confirmed_live": false
     },
     "toolscour": {
-      "age_days": 1,
-      "captured": "2026-12-27T11:17:25Z",
+      "age_days": 0,
+      "captured": "2026-12-28T13:27:20Z",
       "confirmed_live": true
     },
     "twitch-codex": {

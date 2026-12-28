@@ -12,8 +12,8 @@
       "repo": "toolscour",
       "metric": "12,771 tools",
       "phase": 1.7,
-      "captured": "2026-12-27T11:17:25Z",
-      "age_days": 1,
+      "captured": "2026-12-28T13:27:20Z",
+      "age_days": 0,
       "confirmed_live": true
     },
     {
@@ -28,8 +28,8 @@
       "repo": "AI-Arsenal",
       "metric": "1,598 entries",
       "phase": 4.6,
-      "captured": "2026-12-27T11:17:26Z",
-      "age_days": 1,
+      "captured": "2026-12-28T13:27:20Z",
+      "age_days": 0,
       "confirmed_live": true
     },
     {
@@ -37,7 +37,7 @@
       "metric": "38 templates",
       "phase": 2.4,
       "captured": "2026-11-23T19:23:26Z",
-      "age_days": 34,
+      "age_days": 35,
       "confirmed_live": false
     },
     {
