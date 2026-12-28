@@ -99,7 +99,7 @@ class KiranNarayanareddy:
 <!-- COUNTERS:START -->
 **38 live GitHub Pages sites** · **40 live deployments** · **168 original repositories** · **121 stars** · **10 forks** · **5 followers**
 
-<sub>**TypeScript** 66 · **Python** 40 · **JavaScript** 15 · **HTML** 10 · **Rust** 4 · **Go** 2</sub>
+<sub>**TypeScript** 66 · **Python** 41 · **JavaScript** 15 · **HTML** 10 · **Rust** 4 · **Go** 2</sub>
 <!-- COUNTERS:END -->
 
 </div>
@@ -292,8 +292,8 @@ class KiranNarayanareddy:
 </div>
 
 <!-- SHIPPED:START -->
-- 🚀 **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-27
-- 🛰️ **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-27
+- 🚀 **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-28
+- 🛰️ **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-28
 - 🧠 **[`gitscour`](https://github.com/knarayanareddy/gitscour)** — [live](https://knarayanareddy.github.io/gitscour/) · pushed 2026-12-26
 - 🧪 **[`FreeWebsitedesignandPrompts`](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts)** — [live](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/) · pushed 2026-12-13
 - 🔭 **[`Aeroscribe`](https://github.com/knarayanareddy/Aeroscribe)** — [live](https://knarayanareddy.github.io/Aeroscribe/) · pushed 2026-12-01
