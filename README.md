@@ -97,9 +97,9 @@ class KiranNarayanareddy:
 <div align="center">
 
 <!-- COUNTERS:START -->
-**38 live GitHub Pages sites** · **40 live deployments** · **169 original repositories** · **121 stars** · **10 forks** · **5 followers**
+**38 live GitHub Pages sites** · **40 live deployments** · **169 original repositories** · **121 stars** · **11 forks** · **5 followers**
 
-<sub>**TypeScript** 66 · **Python** 41 · **JavaScript** 15 · **HTML** 10 · **Rust** 4 · **Go** 2</sub>
+<sub>**TypeScript** 66 · **Python** 42 · **JavaScript** 15 · **HTML** 10 · **Rust** 4 · **Go** 2</sub>
 <!-- COUNTERS:END -->
 
 </div>
@@ -236,6 +236,8 @@ class KiranNarayanareddy:
 
 | Live site | Stack |
 |-----------|-------|
+| [**dreamswarm**](https://knarayanareddy.github.io/dreamswarm/) | `Rust` |
+| [**Autoorg**](https://knarayanareddy.github.io/Autoorg/) | `TypeScript` |
 | [**FreeWebsitedesignandPrompts**](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/) | `HTML` |
 | [**SAAF-circuit-breaker**](https://knarayanareddy.github.io/SAAF-circuit-breaker/) | `TypeScript` |
 | [**hack-for-good**](https://knarayanareddy.github.io/hack-for-good/) | `TypeScript` |
@@ -243,7 +245,6 @@ class KiranNarayanareddy:
 | [**Courserefresh**](https://knarayanareddy.github.io/Courserefresh/) | `TypeScript` |
 | [**proofpilot**](https://knarayanareddy.github.io/proofpilot/) | `Python` |
 | [**accesshold**](https://knarayanareddy.github.io/accesshold/) | `TypeScript` |
-| [**Autoorg**](https://knarayanareddy.github.io/Autoorg/) | `TypeScript` |
 | [**Handy**](https://knarayanareddy.github.io/Handy/) | `TypeScript` |
 | [**ghosthandshake**](https://knarayanareddy.github.io/ghosthandshake/) | `HTML` |
 | [**twitch-codex**](https://knarayanareddy.github.io/twitch-codex/) | `JavaScript` |
@@ -251,13 +252,13 @@ class KiranNarayanareddy:
 | [**so101-domain-operator**](https://knarayanareddy.github.io/so101-domain-operator/) | `TypeScript` |
 | [**curiolab**](https://knarayanareddy.github.io/curiolab/) | `TypeScript` |
 | [**Nimbus**](https://knarayanareddy.github.io/Nimbus/) | `TypeScript` |
-| [**keepsake**](https://knarayanareddy.github.io/keepsake/) | `HTML` |
 
 </td>
 <td width="50%" valign="top">
 
 | Live site | Stack |
 |-----------|-------|
+| [**keepsake**](https://knarayanareddy.github.io/keepsake/) | `HTML` |
 | [**reflex-physical-ai**](https://knarayanareddy.github.io/reflex-physical-ai/) | `Python` |
 | [**roomsmith**](https://knarayanareddy.github.io/roomsmith/) | `TypeScript` |
 | [**Agentcrash**](https://knarayanareddy.github.io/Agentcrash/) | `TypeScript` |
@@ -266,7 +267,6 @@ class KiranNarayanareddy:
 | [**redflag-eu-compliance**](https://knarayanareddy.github.io/redflag-eu-compliance/) | `Python` |
 | [**jointcheck-solder-inspection**](https://knarayanareddy.github.io/jointcheck-solder-inspection/) | `Python` |
 | [**gridqueue-grid-connection**](https://knarayanareddy.github.io/gridqueue-grid-connection/) | `Python` |
-| [**dreamswarm**](https://knarayanareddy.github.io/dreamswarm/) | `Rust` |
 | [**proofpress-evidence-portal**](https://knarayanareddy.github.io/proofpress-evidence-portal/) | `HTML` |
 | [**3dexperimentation**](https://knarayanareddy.github.io/3dexperimentation/) | `TypeScript` |
 | [**nexttime**](https://knarayanareddy.github.io/nexttime/) | `Python` |
@@ -292,14 +292,14 @@ class KiranNarayanareddy:
 </div>
 
 <!-- SHIPPED:START -->
-- 🚀 **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-28
-- 🛰️ **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-28
-- 🧠 **[`gitscour`](https://github.com/knarayanareddy/gitscour)** — [live](https://knarayanareddy.github.io/gitscour/) · pushed 2026-12-26
-- 🧪 **[`FreeWebsitedesignandPrompts`](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts)** — [live](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/) · pushed 2026-12-13
-- 🔭 **[`Aeroscribe`](https://github.com/knarayanareddy/Aeroscribe)** — [live](https://knarayanareddy.github.io/Aeroscribe/) · pushed 2026-12-01
-- ⚙️ **[`AI-Daily`](https://github.com/knarayanareddy/AI-Daily)** — [live](https://knarayanareddy.github.io/AI-Daily/) · pushed 2026-11-28
-- 🛡️ **[`SAAF-circuit-breaker`](https://github.com/knarayanareddy/SAAF-circuit-breaker)** — [live](https://knarayanareddy.github.io/SAAF-circuit-breaker/) · pushed 2026-11-10
-- 🎛️ **[`hack-for-good`](https://github.com/knarayanareddy/hack-for-good)** — [live](https://knarayanareddy.github.io/hack-for-good/) · pushed 2026-11-08
+- 🚀 **[`dreamswarm`](https://github.com/knarayanareddy/dreamswarm)** — [live](https://knarayanareddy.github.io/dreamswarm/) · pushed 2026-12-29
+- 🛰️ **[`AI-Arsenal`](https://github.com/knarayanareddy/AI-Arsenal)** — [live](https://knarayanareddy.github.io/AI-Arsenal/) · pushed 2026-12-29
+- 🧠 **[`Autoorg`](https://github.com/knarayanareddy/Autoorg)** — [live](https://knarayanareddy.github.io/Autoorg/) · pushed 2026-12-29
+- 🧪 **[`toolscour`](https://github.com/knarayanareddy/toolscour)** — [live](https://knarayanareddy.github.io/toolscour/) · pushed 2026-12-29
+- 🔭 **[`gitscour`](https://github.com/knarayanareddy/gitscour)** — [live](https://knarayanareddy.github.io/gitscour/) · pushed 2026-12-26
+- ⚙️ **[`FreeWebsitedesignandPrompts`](https://github.com/knarayanareddy/FreeWebsitedesignandPrompts)** — [live](https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/) · pushed 2026-12-13
+- 🛡️ **[`Aeroscribe`](https://github.com/knarayanareddy/Aeroscribe)** — [live](https://knarayanareddy.github.io/Aeroscribe/) · pushed 2026-12-01
+- 🎛️ **[`AI-Daily`](https://github.com/knarayanareddy/AI-Daily)** — [live](https://knarayanareddy.github.io/AI-Daily/) · pushed 2026-11-28
 <!-- SHIPPED:END -->
 
 ---

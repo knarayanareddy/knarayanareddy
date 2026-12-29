@@ -5,7 +5,7 @@
       "metric": "manuscript pipeline",
       "phase": 0.0,
       "captured": "2026-12-01T22:53:13Z",
-      "age_days": 26,
+      "age_days": 27,
       "confirmed_live": false
     },
     {
@@ -21,7 +21,7 @@
       "metric": "50,000+ repos",
       "phase": 3.1,
       "captured": "2026-12-27T11:17:27Z",
-      "age_days": 1,
+      "age_days": 2,
       "confirmed_live": true
     },
     {
@@ -45,7 +45,7 @@
       "metric": "7-agent oracle",
       "phase": 5.8,
       "captured": "2026-11-04T12:19:37Z",
-      "age_days": 54,
+      "age_days": 55,
       "confirmed_live": false
     }
   ]

@@ -4,7 +4,7 @@
   "generated": "2026-11-02 10:13 UTC",
   "repos": 169,
   "stars": 121,
-  "forks": 10,
+  "forks": 11,
   "site_count": 40,
   "pages_count": 38,
   "languages": [
@@ -14,7 +14,7 @@
     ],
     [
       "Python",
-      41
+      42
     ],
     [
       "JavaScript",
@@ -43,13 +43,31 @@
   ],
   "sites": [
     {
+      "repo": "dreamswarm",
+      "url": "https://knarayanareddy.github.io/dreamswarm/",
+      "pages": true,
+      "lang": "Rust",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Multi-agent orchestration engine for software engineering, written in Rust"
+    },
+    {
       "repo": "AI-Arsenal",
       "url": "https://knarayanareddy.github.io/AI-Arsenal/",
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "blurb": "Schema-first, Markdown-native encyclopedia of AI engineering — readable by humans, LLMs and agents"
+    },
+    {
+      "repo": "Autoorg",
+      "url": "https://knarayanareddy.github.io/Autoorg/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Autonomous mission orchestration and hardened agentic infrastructure"
     },
     {
       "repo": "toolscour",
@@ -57,7 +75,7 @@
       "pages": true,
       "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
     },
     {
@@ -158,15 +176,6 @@
       "stars": 1,
       "pushed": "2026-11-03",
       "blurb": "Post-booking accessibility evidence monitoring with explicitly approved disruption recovery"
-    },
-    {
-      "repo": "Autoorg",
-      "url": "https://knarayanareddy.github.io/Autoorg/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "Autonomous mission orchestration and hardened agentic infrastructure"
     },
     {
       "repo": "Handy",
@@ -311,15 +320,6 @@
       "stars": 1,
       "pushed": "2026-11-03",
       "blurb": "Energy grid interconnection navigator and flexibility planner"
-    },
-    {
-      "repo": "dreamswarm",
-      "url": "https://knarayanareddy.github.io/dreamswarm/",
-      "pages": true,
-      "lang": "Rust",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "Multi-agent orchestration engine for software engineering, written in Rust"
     },
     {
       "repo": "sallie-returns-ai-agent",
