@@ -5,8 +5,8 @@
   "repos": 169,
   "stars": 121,
   "forks": 11,
-  "site_count": 40,
-  "pages_count": 38,
+  "site_count": 41,
+  "pages_count": 39,
   "languages": [
     [
       "TypeScript",
@@ -43,6 +43,141 @@
   ],
   "sites": [
     {
+      "repo": "AI-Arsenal",
+      "url": "https://knarayanareddy.github.io/AI-Arsenal/",
+      "pages": true,
+      "lang": "JavaScript",
+      "stars": 1,
+      "pushed": "2026-12-30",
+      "blurb": "Schema-first, Markdown-native encyclopedia of AI engineering — readable by humans, LLMs and agents"
+    },
+    {
+      "repo": "toolscour",
+      "url": "https://knarayanareddy.github.io/toolscour/",
+      "pages": true,
+      "lang": "JavaScript",
+      "stars": 1,
+      "pushed": "2026-12-30",
+      "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
+    },
+    {
+      "repo": "FreeWebsitedesignandPrompts",
+      "url": "https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/",
+      "pages": true,
+      "lang": "HTML",
+      "stars": 10,
+      "pushed": "2026-12-29",
+      "blurb": "all the cool looking websites are behind paywalls for people to access, i am trying to democratize this and create a collection of awesome website templates with detailed prompts on how they are built so they can be redily adapted to your use case and can be customized."
+    },
+    {
+      "repo": "Bunqsy",
+      "url": "https://knarayanareddy.github.io/Bunqsy/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 2,
+      "pushed": "2026-12-29",
+      "blurb": "Always-on financial guardian: 7-agent risk oracle, proactive interventions, nightly Dream Mode"
+    },
+    {
+      "repo": "Courserefresh",
+      "url": "https://knarayanareddy.github.io/Courserefresh/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "A course that watches the thing it teaches and rewrites its own lessons when it changes"
+    },
+    {
+      "repo": "idea-dump",
+      "url": "https://knarayanareddy.github.io/idea-dump/",
+      "pages": true,
+      "lang": "Python",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "High-volume idea ingestion feeding a daily autonomous project factory"
+    },
+    {
+      "repo": "Magpie",
+      "url": "https://knarayanareddy.github.io/Magpie/",
+      "pages": true,
+      "lang": "Python",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Autonomous classifieds scout that finds underpriced listings, haggles, and closes the deal"
+    },
+    {
+      "repo": "AI-Daily",
+      "url": "https://knarayanareddy.github.io/AI-Daily/",
+      "pages": true,
+      "lang": "JavaScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "A calm, curated daily briefing for the AI ecosystem, built on a Scout → Challenge → Agree editorial model"
+    },
+    {
+      "repo": "gitscour",
+      "url": "https://knarayanareddy.github.io/gitscour/",
+      "pages": true,
+      "lang": "Python",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Queryable knowledge base of 50,000+ high-star GitHub repositories, sharded and served free from Pages"
+    },
+    {
+      "repo": "ghosthandshake",
+      "url": "https://knarayanareddy.github.io/ghosthandshake/",
+      "pages": true,
+      "lang": "HTML",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Strangers pick the same secret word without saying it, then reveal on Monad"
+    },
+    {
+      "repo": "baoscroll",
+      "url": "https://knarayanareddy.github.io/baoscroll/",
+      "pages": true,
+      "lang": "JavaScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": ""
+    },
+    {
+      "repo": "keepsake",
+      "url": "https://knarayanareddy.github.io/keepsake/",
+      "pages": true,
+      "lang": "HTML",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "A 16×16 on-chain arena where the world — never you — is the attester"
+    },
+    {
+      "repo": "LEGACYVAULTV1.0",
+      "url": "https://knarayanareddy.github.io/LEGACYVAULTV1.0/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Solana-native digital estate executor with a time-delayed, multi-party unlock"
+    },
+    {
+      "repo": "Nimbus",
+      "url": "https://knarayanareddy.github.io/Nimbus/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Solana-native parametric climate cover with deterministic, oracle-driven settlement"
+    },
+    {
+      "repo": "Aeroscribe",
+      "url": "https://knarayanareddy.github.io/Aeroscribe/",
+      "pages": true,
+      "lang": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-12-29",
+      "blurb": "Nine gated stages from literature archaeology to a submission-ready manuscript, every claim traceable to a recorded computation"
+    },
+    {
       "repo": "dreamswarm",
       "url": "https://knarayanareddy.github.io/dreamswarm/",
       "pages": true,
@@ -50,15 +185,6 @@
       "stars": 1,
       "pushed": "2026-12-29",
       "blurb": "Multi-agent orchestration engine for software engineering, written in Rust"
-    },
-    {
-      "repo": "AI-Arsenal",
-      "url": "https://knarayanareddy.github.io/AI-Arsenal/",
-      "pages": true,
-      "lang": "JavaScript",
-      "stars": 1,
-      "pushed": "2026-12-29",
-      "blurb": "Schema-first, Markdown-native encyclopedia of AI engineering — readable by humans, LLMs and agents"
     },
     {
       "repo": "Autoorg",
@@ -70,49 +196,13 @@
       "blurb": "Autonomous mission orchestration and hardened agentic infrastructure"
     },
     {
-      "repo": "toolscour",
-      "url": "https://knarayanareddy.github.io/toolscour/",
-      "pages": true,
-      "lang": "JavaScript",
-      "stars": 1,
-      "pushed": "2026-12-29",
-      "blurb": "3D knowledge galaxy and stack architect over 11,000+ open-source AI tools, models, runtimes and skill packs"
-    },
-    {
-      "repo": "gitscour",
-      "url": "https://knarayanareddy.github.io/gitscour/",
-      "pages": true,
-      "lang": "Python",
-      "stars": 1,
-      "pushed": "2026-12-26",
-      "blurb": "Queryable knowledge base of 50,000+ high-star GitHub repositories, sharded and served free from Pages"
-    },
-    {
-      "repo": "FreeWebsitedesignandPrompts",
-      "url": "https://knarayanareddy.github.io/FreeWebsitedesignandPrompts/",
+      "repo": "proofpress-evidence-portal",
+      "url": "https://knarayanareddy.github.io/proofpress-evidence-portal/",
       "pages": true,
       "lang": "HTML",
-      "stars": 10,
-      "pushed": "2026-12-13",
-      "blurb": "all the cool looking websites are behind paywalls for people to access, i am trying to democratize this and create a collection of awesome website templates with detailed prompts on how they are built so they can be redily adapted to your use case and can be customized."
-    },
-    {
-      "repo": "Aeroscribe",
-      "url": "https://knarayanareddy.github.io/Aeroscribe/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 1,
-      "pushed": "2026-12-01",
-      "blurb": "Nine gated stages from literature archaeology to a submission-ready manuscript, every claim traceable to a recorded computation"
-    },
-    {
-      "repo": "AI-Daily",
-      "url": "https://knarayanareddy.github.io/AI-Daily/",
-      "pages": true,
-      "lang": "JavaScript",
-      "stars": 1,
-      "pushed": "2026-11-28",
-      "blurb": "A calm, curated daily briefing for the AI ecosystem, built on a Scout → Challenge → Agree editorial model"
+      "stars": 0,
+      "pushed": "2026-12-29",
+      "blurb": "Continuous, Scout-led Three.js evidence journey with a constraint-first editorial stage"
     },
     {
       "repo": "SAAF-circuit-breaker",
@@ -142,15 +232,6 @@
       "blurb": "ACAPS Ground Truth — Ninety-second expert elicitation on ACAPS risk statements, with intervals and a dissent loop."
     },
     {
-      "repo": "Courserefresh",
-      "url": "https://knarayanareddy.github.io/Courserefresh/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 1,
-      "pushed": "2026-11-05",
-      "blurb": "A course that watches the thing it teaches and rewrites its own lessons when it changes"
-    },
-    {
       "repo": "proofpilot",
       "url": "https://knarayanareddy.github.io/proofpilot/",
       "pages": true,
@@ -158,15 +239,6 @@
       "stars": 0,
       "pushed": "2026-11-04",
       "blurb": "Move the shipment. Never the payment. Bounded supplier-master change control demo with server-enforced capabilities, isolated browser execution, and independent read-back verification."
-    },
-    {
-      "repo": "Bunqsy",
-      "url": "https://knarayanareddy.github.io/Bunqsy/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 2,
-      "pushed": "2026-11-03",
-      "blurb": "Always-on financial guardian: 7-agent risk oracle, proactive interventions, nightly Dream Mode"
     },
     {
       "repo": "accesshold",
@@ -187,15 +259,6 @@
       "blurb": "Handy is my name and robot is my form"
     },
     {
-      "repo": "ghosthandshake",
-      "url": "https://knarayanareddy.github.io/ghosthandshake/",
-      "pages": true,
-      "lang": "HTML",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "Strangers pick the same secret word without saying it, then reveal on Monad"
-    },
-    {
       "repo": "twitch-codex",
       "url": "https://knarayanareddy.github.io/twitch-codex/",
       "pages": true,
@@ -203,15 +266,6 @@
       "stars": 1,
       "pushed": "2026-11-03",
       "blurb": "Four independent live-audience, accessibility and broadcaster-control builds for TwitchCon"
-    },
-    {
-      "repo": "LEGACYVAULTV1.0",
-      "url": "https://knarayanareddy.github.io/LEGACYVAULTV1.0/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "Solana-native digital estate executor with a time-delayed, multi-party unlock"
     },
     {
       "repo": "so101-domain-operator",
@@ -230,24 +284,6 @@
       "stars": 1,
       "pushed": "2026-11-03",
       "blurb": "Two-screen family science episodes where measured experiments, not canned values, branch the story"
-    },
-    {
-      "repo": "Nimbus",
-      "url": "https://knarayanareddy.github.io/Nimbus/",
-      "pages": true,
-      "lang": "TypeScript",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "Solana-native parametric climate cover with deterministic, oracle-driven settlement"
-    },
-    {
-      "repo": "keepsake",
-      "url": "https://knarayanareddy.github.io/keepsake/",
-      "pages": true,
-      "lang": "HTML",
-      "stars": 1,
-      "pushed": "2026-11-03",
-      "blurb": "A 16×16 on-chain arena where the world — never you — is the attester"
     },
     {
       "repo": "reflex-physical-ai",
@@ -331,15 +367,6 @@
       "blurb": "Omnichannel shoe-retail returns pipeline: a 6-node deterministic state machine with 48h stock holds, defect assessment and human supervisor triage"
     },
     {
-      "repo": "proofpress-evidence-portal",
-      "url": "https://knarayanareddy.github.io/proofpress-evidence-portal/",
-      "pages": true,
-      "lang": "HTML",
-      "stars": 0,
-      "pushed": "2026-11-03",
-      "blurb": "Continuous, Scout-led Three.js evidence journey with a constraint-first editorial stage"
-    },
-    {
       "repo": "3dexperimentation",
       "url": "https://knarayanareddy.github.io/3dexperimentation/",
       "pages": true,
@@ -367,22 +394,13 @@
       "blurb": "Consented conversation capture, 90-second rehearsal, and functional-language progress tracking"
     },
     {
-      "repo": "idea-dump",
-      "url": "https://knarayanareddy.github.io/idea-dump/",
-      "pages": true,
-      "lang": "Python",
+      "repo": "vouwfiets",
+      "url": "https://vouwfiets.vercel.app/",
+      "pages": false,
+      "lang": "JavaScript",
       "stars": 1,
-      "pushed": "2026-09-29",
-      "blurb": "High-volume idea ingestion feeding a daily autonomous project factory"
-    },
-    {
-      "repo": "Magpie",
-      "url": "https://knarayanareddy.github.io/Magpie/",
-      "pages": true,
-      "lang": "Python",
-      "stars": 1,
-      "pushed": "2026-09-26",
-      "blurb": "Autonomous classifieds scout that finds underpriced listings, haggles, and closes the deal"
+      "pushed": "2026-12-29",
+      "blurb": "Folding-bike explorer built on the open Dutch cycling network"
     },
     {
       "repo": "F1Elastichopsworkshack",
@@ -392,15 +410,6 @@
       "stars": 1,
       "pushed": "2026-10-20",
       "blurb": "Explorable 2023–2024 F1 race workspace on Elasticsearch and Hopsworks"
-    },
-    {
-      "repo": "vouwfiets",
-      "url": "https://vouwfiets.vercel.app/",
-      "pages": false,
-      "lang": "JavaScript",
-      "stars": 1,
-      "pushed": "2026-10-07",
-      "blurb": "Folding-bike explorer built on the open Dutch cycling network"
     }
   ]
 }
